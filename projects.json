@@ -1,0 +1,31 @@
+[
+    {
+        "id": 1,
+        "title": "Lain",
+        "description": "Website",
+        "image": "/projects/lainss.png",
+        "link": "https://www.google.com"
+    },
+    {
+        "id": 2,
+        "title": "Strumly",
+        "description": "Website",
+        "image": "/projects/guitars.png",
+        "link": "https://www.google.com"
+    },
+    {
+        "id": 3,
+        "title": "Roke",
+        "description": "Website",
+        "image": "/projects/roke.png",
+        "link": "https://www.google.com"
+    },
+    {
+        "id": 4,
+        "title": "Conference",
+        "description": "Website",
+        "image": "/projects/conference.png",
+        "link": "https://www.google.com"
+    }
+    
+]

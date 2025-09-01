@@ -2,13 +2,14 @@ import React from 'react'
 import { ProjectType } from '@/types'
 import Image from 'next/image'
 import Typography from './typography'
+import Link from 'next/link'
 interface ProjectCardProps {
     project: ProjectType
 }
 
 const ProjectCard = ({ project }: ProjectCardProps) => {
   return (
-    <div className='h-[90dvh] rounded-sm flex relative items-center justify-center p-10 bg-[#F4F3F1]'>
+    <Link href={project.link} className='h-[90dvh] rounded-sm flex relative items-center justify-center p-10 bg-[#F4F3F1]'>
         <div className='w-[83%] h-[34dvh] relative bg-none'>
             <Image src={project.image} alt={project.title} fill className='object-cover shadow-lg rounded-lg' />
         </div>
@@ -17,7 +18,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
                 <Typography variant='small' weight='medium'>{project.title}</Typography>
                 <Typography variant='small' weight='normal' className='text-neutral-300'>{project.description}</Typography>
         </div>
-    </div>
+    </Link>
   )
 }
 

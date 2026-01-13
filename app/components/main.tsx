@@ -5,6 +5,7 @@ import Hero from './hero'
 import Projects from '@/projects.json'
 import ProjectCard from './project-card'
 import Lenis from 'lenis'
+import Footer from './footer'
 const Main = () => {
 
     useEffect(() => {
@@ -28,6 +29,7 @@ const Main = () => {
                     <ProjectCard key={project.id} project={project} />
                 ))}
             </div>
+            <Footer />
         </div>
     )
 }

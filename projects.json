@@ -1,31 +1,53 @@
 [
     {
         "id": 1,
-        "title": "Demon Slayer",
+        "title": "Iron Mike",
         "description": "Website",
-        "image": "/gallery/demon-slayer.png",
-        "link": "https://www.google.com"
+        "image": "/gallery/mike-tyson.png",
+        "link": "/mike-tyson"
     },
     {
         "id": 2,
-        "title": "Strumly",
+        "title": "Parallax",
         "description": "Website",
-        "image": "/projects/guitars.png",
-        "link": "https://www.google.com"
+        "image": "/gallery/parallax.png",
+        "link": "/parallax"
     },
     {
         "id": 3,
-        "title": "Roke",
+        "title": "Demon Slayer",
         "description": "Website",
-        "image": "/projects/roke.png",
-        "link": "https://www.google.com"
+        "image": "/gallery/demon-slayer.png",
+        "link": "/demon-slayer"
     },
     {
         "id": 4,
-        "title": "Conference",
+        "title": "Immersive Scroll",
         "description": "Website",
-        "image": "/projects/conference.png",
-        "link": "https://www.google.com"
+        "image": "/gallery/immersive.png",
+        "link": "/immersive-scroll"
+    },
+    {
+        "id": 5,
+        "title": "Strumly",
+        "description": "Website",
+        "image": "/projects/guitars.png",
+        "link": "https://strumly.vercel.app/",
+        "out": true
+    },
+    {
+        "id": 6,
+        "title": "Lain",
+        "description": "Website",
+        "image": "/gallery/lain.png",
+        "link": "https://lain-psi.vercel.app/"
+    },
+    {
+        "id": 7,
+        "title": "Roke",
+        "description": "Website",
+        "image": "/projects/roke.png",
+        "link": "https://roke.vercel.app/",
+        "out": true
     }
-    
 ]

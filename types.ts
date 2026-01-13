@@ -4,4 +4,5 @@ export interface ProjectType {
     description: string
     image: string
     link: string
+    out?: boolean
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Montserrat, Playfair_Display } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next"
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -26,6 +27,7 @@ export default function RootLayout({
       <body
         className={`${montserrat.className} antialiased`}
       >
+        <Analytics />
         {children}
       </body>
     </html>

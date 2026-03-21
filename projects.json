@@ -2,52 +2,41 @@
     {
         "id": 1,
         "title": "Iron Mike",
-        "description": "Website",
+        "description": "Development",
         "image": "/gallery/mike-tyson.png",
-        "link": "/mike-tyson"
+        "link": "/mike-tyson",
+        "color": "#e7e7e7"
     },
     {
         "id": 2,
-        "title": "Parallax",
-        "description": "Website",
-        "image": "/gallery/parallax.png",
-        "link": "/parallax"
+        "title": "Lumière",
+        "description": "Design & Development",
+        "image": "/gallery/lumiere.png",
+        "link": "/lumiere",
+        "color": "#212121"
     },
     {
         "id": 3,
-        "title": "Demon Slayer",
-        "description": "Website",
-        "image": "/gallery/demon-slayer.png",
-        "link": "/demon-slayer"
+        "title": "NetPilot",
+        "description": "Design & Development",
+        "image": "/gallery/netpilot.png",
+        "link": "/netpilot",
+        "color": "#090E1F"
     },
     {
         "id": 4,
-        "title": "Immersive Scroll",
-        "description": "Website",
-        "image": "/gallery/immersive.png",
-        "link": "/immersive-scroll"
+        "title": "Parallax",
+        "description": "Design & Development",
+        "image": "/gallery/parallax.png",
+        "link": "/parallax",
+        "color": "#ff963a"
     },
     {
         "id": 5,
-        "title": "Strumly",
-        "description": "Website",
-        "image": "/projects/guitars.png",
-        "link": "https://strumly.vercel.app/",
-        "out": true
-    },
-    {
-        "id": 6,
-        "title": "Lain",
-        "description": "Website",
-        "image": "/gallery/lain.png",
-        "link": "https://lain-psi.vercel.app/"
-    },
-    {
-        "id": 7,
-        "title": "Roke",
-        "description": "Website",
-        "image": "/projects/roke.png",
-        "link": "https://roke.vercel.app/",
-        "out": true
+        "title": "Demon Slayer",
+        "description": "Development",
+        "image": "/gallery/demon-slayer.png",
+        "link": "/demon-slayer",
+        "color": "#390000"
     }
 ]

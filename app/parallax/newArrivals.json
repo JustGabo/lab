@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "coverImage": "/nixtio/new-arrivals/crewneck-sweater.png",
+        "images": [],
+        "title": "Crewneck Sweater",
+        "price": 2000,
+        "slug": "crewneck-sweater",
+        "description": "New-season crewneck in a soft, breathable knit. Timeless round neck and relaxed fit. Easy to layer or wear on its own. A fresh take on an everyday essential."
+    },
+    {
+        "id": 2,
+        "coverImage": "/nixtio/new-arrivals/vneck-sweater.png",
+        "images": [],
+        "title": "V-Neck Sweater",
+        "price": 2500,
+        "slug": "vneck-sweater",
+        "description": "V-neck sweater in a refined knit. Elongates the neckline and pairs well with collared shirts or alone. Comfortable and versatile for work and weekends."
+    },
+    {
+        "id": 3,
+        "coverImage": "/nixtio/new-arrivals/slim-fit-jacket.png",
+        "images": [],
+        "title": "Slim Fit Jacket",
+        "price": 2200,
+        "slug": "slim-fit-jacket",
+        "description": "Slim-fit jacket with a tailored silhouette. Lightweight and easy to pack. Dresses up a simple outfit without weighing you down. Ideal for transitional weather."
+    },
+    {
+        "id": 4,
+        "coverImage": "/nixtio/new-arrivals/racerback-bra.png",
+        "images": [],
+        "title": "Racerback Bra",
+        "price": 2499,
+        "slug": "racerback-bra",
+        "description": "Racerback bra designed for support and freedom of movement. Breathable fabric and a secure fit. Stays hidden under tanks and tees. Built for everyday comfort and activity."
+    }
+]

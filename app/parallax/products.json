@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "coverImage": "/parallax/mainProducts/cinese.png",
+        "images": ["/parallax/mainProducts/cinese.png", "/parallax/mainProducts/long-sleve-2.png", "/parallax/mainProducts/long-sleve-3.png", "/parallax/mainProducts/long-sleve-4.png"],
+        "title": "Long Sleve",
+        "price": 2999,
+        "slug": "long-sleeve",
+        "description": "Essential long sleeve top in soft cotton blend. Clean lines and a relaxed fit make it perfect for layering or wearing alone. Versatile enough for the office or weekend. Available in neutral tones."
+    },
+    {
+        "id": 2,
+        "coverImage": "/parallax/mainProducts/mongolian.png",
+        "images": [],
+        "title": "Mongolian",
+        "price": 2000,
+        "slug": "mongolian",
+        "description": "Inspired by traditional Mongolian knitwear, this piece brings texture and warmth to your wardrobe. Cozy ribbed fabric and a timeless silhouette. Ideal for cold days and casual outings."
+    },
+    {
+        "id": 3,
+        "coverImage": "/parallax/mainProducts/zip-sweater.png",
+        "images": [],
+        "title": "Zip Sweater",
+        "price": 2500,
+        "slug": "zip-sweater",
+        "description": "Half-zip sweater in premium wool blend. Easy to throw on and adjust throughout the day. Minimal design with a modern fit. A go-to for travel, work, and downtime."
+    },
+    {
+        "id": 4,
+        "coverImage": "/parallax/mainProducts/neck-sweater.png",
+        "images": [],
+        "title": "Neck Sweater",
+        "price": 2000,
+        "slug": "neck-sweater",
+        "description": "Classic neck sweater with a refined crew neckline. Lightweight knit that breathes well and layers effortlessly. Simple, understated style for everyday wear."
+    },
+    {
+        "id": 5,
+        "coverImage": "/parallax/mainProducts/cardigan-sweater.png",
+        "images": [],
+        "title": "Cardigan Sweater",
+        "price": 3500,
+        "slug": "cardigan-sweater",
+        "description": "Elegant cardigan in a soft, drapey knit. Button-front closure and relaxed fit. Perfect over a tee or blouse. A wardrobe staple that works from season to season."
+    },
+    {
+        "id": 6,
+        "coverImage": "/parallax/mainProducts/henley-sweater.png",
+        "images": [],
+        "title": "Henley Sweater",
+        "price": 1999,
+        "slug": "henley-sweater",
+        "description": "Casual henley sweater with a placket neckline. Comfortable cotton blend and a relaxed cut. Effortless style for weekends and low-key occasions."
+    },
+    {
+        "id": 7,
+        "coverImage": "/parallax/mainProducts/structured-sweater.png",
+        "images": [],
+        "title": "Structured Sweater",
+        "price": 2999,
+        "slug": "structured-sweater",
+        "description": "Sweater with a defined shape and clean construction. Holds its form while staying comfortable. Polished enough for smart-casual settings, soft enough for all-day wear."
+    },
+    {
+        "id": 8,
+        "coverImage": "/parallax/mainProducts/midi-dress.png",
+        "title": "Midi Dress",
+        "images": [],
+        "price": 2599,
+        "slug": "midi-dress",
+        "description": "Flowing midi dress in a versatile length. Easy to dress up or down. Lightweight fabric that moves with you. A one-piece solution for brunch, travel, or evening."
+    }
+]

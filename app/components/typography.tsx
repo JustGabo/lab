@@ -1,4 +1,4 @@
-import React, { ReactNode, ElementType } from 'react'
+import React, { ReactNode, ElementType, createElement } from 'react'
 
 // Simple utility function to combine class names
 const cn = (...classes: (string | undefined)[]) => {
@@ -65,17 +65,17 @@ const Typography = ({
 
   const Component = componentMap[variant]
 
-  return (
-    <Component 
-      className={cn(
+  return createElement(
+    Component,
+    {
+      className: cn(
         variantStyles[variant],
         weightStyles[weight],
         colorStyles[color],
         className
-      )}
-    >
-      {children}
-    </Component>
+      ),
+    },
+    children
   )
 }
 

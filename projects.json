@@ -1,31 +1,42 @@
 [
     {
         "id": 1,
-        "title": "Lain",
-        "description": "Website",
-        "image": "/projects/lainss.png",
-        "link": "https://www.google.com"
+        "title": "Iron Mike",
+        "description": "Development",
+        "image": "/gallery/mike-tyson.png",
+        "link": "/mike-tyson",
+        "color": "#e7e7e7"
     },
     {
         "id": 2,
-        "title": "Strumly",
-        "description": "Website",
-        "image": "/projects/guitars.png",
-        "link": "https://www.google.com"
+        "title": "Lumière",
+        "description": "Design & Development",
+        "image": "/gallery/lumiere.png",
+        "link": "/lumiere",
+        "color": "#212121"
     },
     {
         "id": 3,
-        "title": "Roke",
-        "description": "Website",
-        "image": "/projects/roke.png",
-        "link": "https://www.google.com"
+        "title": "NetPilot",
+        "description": "Design & Development",
+        "image": "/gallery/netpilot.png",
+        "link": "/netpilot",
+        "color": "#090E1F"
     },
     {
         "id": 4,
-        "title": "Conference",
-        "description": "Website",
-        "image": "/projects/conference.png",
-        "link": "https://www.google.com"
+        "title": "Parallax",
+        "description": "Design & Development",
+        "image": "/gallery/parallax.png",
+        "link": "/parallax",
+        "color": "#ff963a"
+    },
+    {
+        "id": 5,
+        "title": "Demon Slayer",
+        "description": "Development",
+        "image": "/gallery/demon-slayer.png",
+        "link": "/demon-slayer",
+        "color": "#390000"
     }
-    
 ]

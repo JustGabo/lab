@@ -199,7 +199,7 @@ function Modal(
                 animate={active ? "open" : "closed"}
                 className="w-[300px] pointer-events-none z-10 h-[250px] overflow-hidden top-0 absolute flex items-center justify-center"
             >
-                <div
+                <motion.div
                     style={{
                         top: `${index * -100}%`,
                         transition: "top 0.5s cubic-bezier(0.76, 0, 0.24, 1)",
@@ -207,7 +207,7 @@ function Modal(
                     className="w-full h-full absolute"
                 >
                     {projects.map((project, index) => (
-                        <div
+                        <motion.div
                             style={{ backgroundColor: project.color }}
                             key={project.id}
                             className="relative bg-[#343434] w-full h-full flex items-center justify-center"
@@ -219,9 +219,9 @@ function Modal(
                                 height={0}
                                 alt="image"
                             />
-                        </div>
+                        </motion.div>
                     ))}
-                </div>
+                </motion.div>
             </motion.div>
 
             {/* <motion.div

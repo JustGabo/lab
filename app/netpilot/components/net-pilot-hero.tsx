@@ -12,32 +12,33 @@ const TRUSTED_LOGOS = [
 const NetPilotHero = () => {
     return (
         <section className="relative w-full pointer-events-none min-h-screen flex flex-col items-center justify-center gap-10 px-6 py-20 text-center">
-            <div className="absolute top-0 left-0 w-full h-full bg-black/25 z-10 pointer-events-none"/>
-            <div className="flex flex-col items-center z-50 justify-center gap-5">
-                <h1 className="text-4xl sm:text-5xl text-white w-[60%] font-bold tracking-tight mx-auto leading-none">
-                    {/* Your internet,
-                    managed by AI. */}
-                    <br />
-                        Next-gen network automation for your home or business.
-                    <span className="block font-normal  mt-2">
-                    </span>
+            <div
+                className="pointer-events-none absolute inset-0 z-10"
+                style={{
+                    background:
+                        "radial-gradient(ellipse 80% 58% at 50% 40%, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.72) 36%, rgba(0,0,0,0.2) 62%, transparent 80%)",
+                }}
+            />
+            <div className="relative z-20 flex flex-col items-center justify-center gap-5">
+                <h1 className="mx-auto w-[60%] text-4xl font-bold leading-none tracking-tight text-white sm:text-5xl">
+                    Next-gen network automation for your home or business.
                 </h1>
 
-                <p className="text-lg text-white/90 max-w-2xl mx-auto font-normal">
+                <p className="mx-auto max-w-2xl text-lg font-normal text-white/80">
                     Optimize speed, troubleshoot issues, and take control—all
                     from one dashboard.
                 </p>
 
-                <div className="flex flex-wrap items-center pointer-events-auto z-50 justify-center gap-4">
+                <div className="pointer-events-auto z-20 flex flex-wrap items-center justify-center gap-6">
                     <a
                         href="#"
-                        className="inline-flex items-center justify-center text-sm rounded-lg px-8 py-3 font-medium bg-neutral-300 text-black transition-opacity hover:opacity-90"
+                        className="inline-flex items-center justify-center rounded-lg border border-white bg-white px-8 py-3 text-sm font-medium text-black transition-opacity hover:opacity-90"
                     >
                         Get started
                     </a>
                     <a
                         href="#"
-                        className="inline-flex items-center backdrop-blur-sm bg-white/20  justify-center text-sm rounded-lg px-8 py-3 font-medium text-white transition-opacity hover:opacity-90"
+                        className="text-sm text-white/75 underline-offset-4 transition-colors hover:text-white hover:underline"
                     >
                         See how it works
                     </a>

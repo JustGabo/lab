@@ -1,0 +1,109 @@
+.album-card-animated-list {
+  --al-tile: transparent;
+  --al-tile-edge: transparent;
+  --al-tile-highlight: transparent;
+  --al-tile-shadow: none;
+  --al-thumb: rgb(64 64 64 / 0.85);
+  --al-hover: none;
+  --al-press: none;
+  --al-active: none;
+  --al-width: 100%;
+}
+
+.album-card-animated-list [role='listbox'] {
+  height: 100%;
+  max-height: 100%;
+  padding: 0 12px 0 0;
+  border-radius: 0;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(64 64 64 / 0.85) transparent;
+}
+
+.album-card-animated-list [role='listbox']::-webkit-scrollbar {
+  width: 6px;
+}
+
+.album-card-animated-list [role='listbox']::-webkit-scrollbar-track {
+  margin-block: 2px;
+  background: transparent;
+  border-radius: 999px;
+}
+
+.album-card-animated-list [role='listbox']::-webkit-scrollbar-thumb {
+  background: rgb(64 64 64 / 0.85);
+  border: 1px solid rgb(38 38 38 / 0.9);
+  border-radius: 999px;
+}
+
+.album-card-animated-list [role='listbox']::-webkit-scrollbar-thumb:hover {
+  background: rgb(82 82 82 / 0.95);
+}
+
+.album-card-animated-list [role='listbox']::-webkit-scrollbar-button {
+  display: none;
+  height: 0;
+  width: 0;
+}
+
+.album-card-track-item {
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 36px;
+  height: 36px;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  filter: none;
+  transition: color 0.18s ease;
+}
+
+.album-card-track-item:hover .album-card-track-title,
+.album-card-track-item:focus-visible .album-card-track-title {
+  color: rgb(255 255 255);
+}
+
+.album-card-track-item:hover,
+.album-card-track-item:active,
+.album-card-track-item[data-selected] {
+  filter: none;
+}
+
+.album-card-track-item > span[aria-hidden='true'] {
+  display: none;
+}
+
+.album-card-animated-list [role='listbox']:focus-visible {
+  outline: none;
+}
+
+.glass-song-player__surface > div:last-child {
+  width: 100%;
+  align-items: stretch;
+  justify-content: stretch;
+  padding: 11px 14px 10px;
+}
+
+.glass-song-player__surface {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06),
+    0 12px 32px -24px rgba(0, 0, 0, 0.75);
+}
+
+.album-play-fab {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+.glass-song-player__play {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 9999px;
+  background: rgb(255 255 255);
+  color: rgb(10 10 10);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.28);
+}

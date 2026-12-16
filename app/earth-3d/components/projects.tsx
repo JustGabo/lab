@@ -41,9 +41,9 @@ export default function Projects() {
     const [selectedProject, setSelectedProject] = useState<number | null>(null);
 
     return (
-        <div className="relative flex w-full min-h-screen gap-16 p-16">
+        <div className="relative flex w-full min-h-screen items-center mt-8 gap-16 p-16">
             <Titles data={data} setSelectedProject={setSelectedProject} selectedProject={selectedProject} />
-            <Descriptions data={data} selectedProject={selectedProject} />
+            {/* <Descriptions data={data} selectedProject={selectedProject} /> */}
         </div>
     );
 }

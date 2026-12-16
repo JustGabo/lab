@@ -19,7 +19,7 @@ export default function index() {
     })
 
     return (
-        <div ref={container} className="w-full h-[500vh]">
+        <div ref={container} className="w-full bg-neutral-900 h-[500vh]">
             <div className="w-full h-screen sticky top-0">
                 <Canvas>
                     <Cube progress={smoothProgress} />
@@ -71,7 +71,7 @@ function Cube({progress}: {progress: MotionValue<number>}) {
     return (
         <motion.mesh ref={mesh}>
             <boxGeometry args={[2.5, 2.5, 2.5]} />
-            <meshStandardMaterial color="red" />
+            <meshStandardMaterial color="#1a2f57" />
         </motion.mesh>
     );
 }

@@ -10,6 +10,7 @@ import Navbar from "./components/navbar"
 import MainGrid from "./components/main-grid";
 import NewArrivals from "./components/new-arrivals";
 import ImageTimeline from "./components/image-timeline";
+import Hero from "./components/hero";
 
 const images = [
     "1.jpg",
@@ -88,7 +89,8 @@ const Content = () => {
     return (
         <main className="containers bg-[#F6F6F6]">
             <Navbar />
-            <SecondHero />
+            {/* <SecondHero /> */}
+            <Hero/>
             <div ref={container} className="colums-container">
                 <Column images={[images[0], images[1], images[2]]} y={y} />
                 <Column images={[images[5], images[4], images[9]]} y={y2} />

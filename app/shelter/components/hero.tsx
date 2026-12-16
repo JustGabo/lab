@@ -20,7 +20,7 @@ const Hero = () => {
                 SHELTER
               </h1>
               <p className="text-2xl h1 md:text-[3vw] leading-none font-serif mb-6">001</p>
-              <h2 className="text-4xl  md:text-[4.2vw] font-serif leading-tight">
+              <h2 className="text-4xl text-white md:text-[4.2vw] font-serif leading-tight">
                 COLLECTION
               </h2>
             </div>
@@ -46,7 +46,7 @@ const Hero = () => {
           <div className="flex flex-col relative">
             <Link 
               href="/collection" 
-              className="text-sm uppercase absolute bottom-0 right-3 tracking-wider font-semibold hover:underline transition-all"
+              className="text-sm uppercase text-white absolute bottom-0 right-3 tracking-wider font-semibold hover:underline transition-all"
             >
               VIEW COLLECTION
             </Link>

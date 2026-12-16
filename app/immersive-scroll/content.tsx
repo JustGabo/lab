@@ -71,7 +71,7 @@ const Content = () => {
     ];
 
     return (
-        <div className="main-container">
+        <div className="main-container bg-black">
             <div className="title-container">
                 <Typography variant="h6" weight="normal">
                     Scroll down to see the magic.

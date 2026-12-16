@@ -41,12 +41,12 @@ function Title({ data, setSelectedProject }: TitleProps) {
                 onMouseLeave={() => setSelectedProject(null)}
             >
                 <motion.p
-                    className="absolute uppercase top-0 left-0 z-[2] text-[#ffe3e0] font-bold leading-tight m-0 "
+                    className="absolute uppercase top-0 left-0 z-[2] text-[#e7983e] font-bold leading-tight m-0 "
                     style={{ clipPath }}
                 >
                     {title}
                 </motion.p>
-                <p className="block absolute uppercase top-0 z-[1] font-bold leading-tight m-0 text-[#161616] ">{title}</p>
+                <p className="block absolute uppercase top-0 z-[1] font-bold leading-tight m-0 text-[#313131] ">{title}</p>
             </div>
         </div>
     );

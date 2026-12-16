@@ -111,32 +111,18 @@ const LightHero = () => {
                 </div>
             </nav>
 
-            <div className="flex flex-col justify-between w-full h-screen absolute top-0 left-0">
-                <div className="relative flex-1 flex flex-col justify-center pt-24 pb-8 px-6 md:px-12 lg:px-16 max-w-4xl">
-                    <h1
-                        style={{
-                            background:
-                                `linear-gradient(to right, rgba(255,255,255,0.45), rgba(255,255,255,1))`,
-                            // WebkitBackgroundClip: "text",
-                            backgroundClip: "text",
-                            color: "transparent",
-                        }}
-                        className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tight drop-shadow-lg leading-[1.1] bg-clip-text text-transparent"
-                    >
+            <div className="absolute top-0 left-0 z-10 flex h-screen w-full flex-col justify-between">
+                <div className="relative flex max-w-4xl flex-1 flex-col justify-center px-6 pt-24 pb-8 md:px-12 lg:px-16">
+                    <h1 className="text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
                         <span className="block">Light, Crafted</span>
                         <span className="block">with Intention</span>
                     </h1>
                     <a
                         href="#explore"
-                        className="mt-8 inline-flex items-center gap-2 w-fit px-6 py-3.5 rounded-3xl bg-white/15 hover:bg-white/10 text-white font-medium text-sm tracking-wide transition-all duration-300 bg-gradient-to-bl from-black/10 to-black/60 "
+                        className="mt-8 inline-flex w-fit items-center gap-2 rounded-3xl bg-white px-6 py-3.5 text-sm font-medium tracking-wide text-black transition-opacity hover:opacity-90"
                     >
-                        <p className="bg-gradient-to-bl flex items-center gap-2 from-white to-white/50 bg-clip-text text-transparent">
-                            Explore the Collection
-                            <ArrowRight
-                                className="w-4 h-4 text-white/80"
-                                aria-hidden
-                            />
-                        </p>
+                        Explore the Collection
+                        <ArrowRight className="h-4 w-4" aria-hidden />
                     </a>
                 </div>
 

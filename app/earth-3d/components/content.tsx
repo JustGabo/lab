@@ -16,11 +16,11 @@ const Content = () => {
     }, []);
 
     return (
-            <div className="h-[60vw] mt-[100vh] mb-[100vh] bg-neutral-800 relative flex items-center justify-center">
-                <Earth />
-                <div className="absolute h-screen w-full top-0">
-                    <Projects />
-                </div>
+        <div className="h-[60vw] mt-[100vh] mb-[100vh] bg-neutral-900 relative flex items-center justify-center">
+            <Earth />
+            <div className="absolute h-screen w-full top-0">
+                <Projects />
+            </div>
         </div>
     );
 };

@@ -40,8 +40,8 @@ const Hero = () => {
         const tl2 = gsap.timeline({
             scrollTrigger: {
                 trigger: secondContainer.current,
-                start: "2% top",
-                end: "50% 65%",
+                start: "30% 30%",
+                end: "50% 60%",
                 scrub: true,
                 // markers: true,
             },
@@ -49,14 +49,19 @@ const Hero = () => {
 
         tl2.to(".first-text", {
             opacity: 1,
-        }, 0).to(".design-text", {
-            top: secondText.current?.getBoundingClientRect().height,
-        },1).to(".into-text", {
-            bottom: secondText.current?.getBoundingClientRect().height,
-        },1).to(".opacity-text", {
+        }, 0).to(".opacity-text", {
             opacity: 1,
-        },1.3)
+        }, 0);
 
+        // tl2.to(".first-text", {
+        //     opacity: 1,
+        // }, 0).to(".design-text", {
+        //     top: secondText.current?.getBoundingClientRect().height,
+        // },1).to(".into-text", {
+        //     bottom: secondText.current?.getBoundingClientRect().height,
+        // },1).to(".opacity-text", {
+        //     opacity: 1,
+        // },1.3)
 
         tl.to(littleContainer.current, {
             width: "100%",
@@ -67,7 +72,6 @@ const Hero = () => {
         // .to(".experience-text", {
         //     x: "0%",
         // }, 1);
-
 
         return () => {
             ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
@@ -89,15 +93,15 @@ const Hero = () => {
     return (
         <div
             ref={mainContainer}
-            className="flex flex-col  text-[#505050] relative justify-center h-[200vh]"
+            className="flex flex-col z-50  text-[#505050] relative justify-center h-[200vh]"
         >
             <div
                 ref={secondContainer}
                 className="w-full h-[200vh] absolute top-0 left-0"
             />
-            <div className="h-screen w-full flex items-center justify-center">
+            <div className="h-screen bg-white w-full flex items-center justify-center z-50">
                 <div
-                    className="w-[25vw] h-[30vh] overflow-hidden z-40 bg-[#F8F7F1] text-[#505050]"
+                    className="w-[25vw] h-[30vh] overflow-hidden z-50 bg-[#F8F7F1] text-[#505050]"
                     ref={littleContainer}
                 >
                     <div className="w-full h-full relative flex items-center justify-center">
@@ -107,12 +111,12 @@ const Hero = () => {
                         >
                             Les paul
                         </h2>
-                        <div className="absolute flex flex-col items-start top-0 text-[14vw] leading-36 uppercase font-extrabold whitespace-nowrap left-0 flex-nowrap">
+                        <div className="absolute flex flex-col items-start top-0 text-[14vw] leading-40 uppercase font-extrabold whitespace-nowrap left-0 flex-nowrap">
                             <p
                                 ref={secondText}
-                                className={`experience-text opacity-text   transition-all duration-500  ${
+                                className={`experience-text opacity-text   transition-all duration-00  ${
                                     bringText
-                                        ? "opacity-100 delay-700"
+                                        ? "opacity-100 dela-700"
                                         : "opacity-0"
                                 } relative`}
                             >
@@ -125,33 +129,33 @@ const Hero = () => {
                                         bringText ? secondTextHeight : 0
                                     }px`,
                                 }}
-                                className={`first-text design-text absolute opacity-0 transition-all duration-500 ${
+                                className={`first-text design-text absolut opacity-0 transition-all duration-00 ${
                                     bringText &&
-                                    `delay-700`
+                                    `dela-700`
                                 }`}
                             >
                                 Design
                             </p>
                         </div>
-                        <div className="absolute experience-container flex flex-col items-end bottom-0 text-[14vw] leading-36 uppercase font-extrabold whitespace-nowrap right-0 flex-nowrap">
+                        <div className="absolute experience-container flex flex-col items-end bottom-0 text-[14vw] leading-40 uppercase font-extrabold whitespace-nowrap right-0 flex-nowrap">
                             <p
                                 style={{
                                     bottom: `${
                                         bringText ? secondTextHeight : 0
                                     }px`,
                                 }}
-                                className={`first-text into-text absolute opacity-0 transition-all duration-500 ${
+                                className={`first-text into-text absolut opacity-0 transition-all duration-00 ${
                                     bringText &&
-                                    `delay-700`
+                                    `dela-700`
                                 }`}
                             >
                                 Into
                             </p>
                             <p
                                 ref={secondText}
-                                className={`experience-text opacity-text transition-all duration-500  ${
+                                className={`experience-text opacity-text transition-all duration-00  ${
                                     bringText
-                                        ? "opacity-100 delay-700"
+                                        ? "opacity-100 dela-700"
                                         : "opacity-0"
                                 } relative`}
                             >
@@ -166,7 +170,8 @@ const Hero = () => {
                     <div className="w-full h-screen px-16 flex items-center">
                         <div className="text-center w-[60%] mx-auto uppercase font-medium leading-7 text-2xl">
                             <p>
-                                Les Paul reshaped the sound of modern music, {" "}
+                                Les Paul reshaped the sound of modern music,
+                                {"  "}
                                 <span className="font-light italic">
                                     becoming a symbol of power and expression
                                 </span>{" "}

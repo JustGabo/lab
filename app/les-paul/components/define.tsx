@@ -83,8 +83,8 @@ const Define = () => {
             ref={fourthMainContainer}
             className="flex overflow-y-hidden flex-col text-[#505050] bg-[#F8F7F1] relative justify-center h-[100vh]"
         >
-            <div className="w-full h-full text-[13vw] leading-36 uppercase font-extrabold whitespace-nowrap left-0 flex-nowrap">
-                <div className="flex flex-col items-start top-0 text-[13vw] leading-36 uppercase font-extrabold whitespace-nowrap left-0 flex-nowrap">
+            <div className="w-full h-full text-[13vw] leading-40 uppercase font-extrabold whitespace-nowrap left-0 flex-nowrap">
+                <div className="flex flex-col items-start top-0 text-[13vw] leading-40 uppercase font-extrabold whitespace-nowrap left-0 flex-nowrap">
                     <p
                         ref={secondText}
                         className={`experience-text  transition-all duration-500  ${
@@ -95,9 +95,9 @@ const Define = () => {
                     </p>
 
                     <p
-                        style={{
-                            top: `${bringText ? secondTextHeight : 0}px`,
-                        }}
+                        // style={{
+                        //     top: `${bringText ? secondTextHeight : 0}px`,
+                        // }}
                         className={`first-text ml-2  opacity-0 transition-all duration-500 ${
                             bringText &&
                             `delay-700`
@@ -107,7 +107,7 @@ const Define = () => {
                     </p>
                 </div>
 
-                <div className="absolute experience-container flex flex-col items-end bottom-0 text-[13vw] leading-36 uppercase font-extrabold whitespace-nowrap right-0 flex-nowrap">
+                <div className="absolut experience-container flex flex-col items-end bottom-0 text-[13vw] leading-40 uppercase font-extrabold whitespace-nowrap right-0 flex-nowrap">
                     <p
                         style={{
                             bottom: `${bringText ? secondTextHeight : 0}px`,
@@ -135,7 +135,7 @@ const Define = () => {
                         ref={littleContainer}
                     >
                         <div className="w-full h-full relative flex items-center justify-center">
-                            <div className="absolute flex flex-col items-start top-0 text-[14vw] leading-36 uppercase font-extrabold whitespace-nowrap left-0 flex-nowrap">
+                            <div className="absolute flex flex-col items-start top-0 text-[14vw] leading-40 uppercase font-extrabold whitespace-nowrap left-0 flex-nowrap">
                                 <p
                                     ref={secondText}
                                     className={`experience-text  transition-all duration-500  ${

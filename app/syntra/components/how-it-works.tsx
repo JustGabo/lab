@@ -321,11 +321,15 @@ const HowItWorks = () => {
 
 export default HowItWorks;
 
-const Badge = ({ children, color = "default" }: any) => {
-    const styles = {
-        default: "bg-neutral-800 text-neutral-300",
-        primary: "bg-orange-500 text-white",
-    };
+const badgeStyles = {
+    default: "bg-neutral-800 text-neutral-300",
+    primary: "bg-orange-500 text-white",
+} as const;
+
+type BadgeColor = keyof typeof badgeStyles;
+
+const Badge = ({ children, color = "default" }: { children: React.ReactNode; color?: BadgeColor }) => {
+    const styles = badgeStyles;
 
     return (
         <span className={`px-2 py-[2.5px] rounded text-[6px] ${styles[color]}`}>

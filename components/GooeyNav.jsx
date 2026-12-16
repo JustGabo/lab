@@ -201,6 +201,29 @@ const build = gl => {
   return { program, uniforms, buffer, position: gl.getAttribLocation(program, 'aPosition') };
 };
 
+/**
+ * @typedef {{ label?: string; href?: string; icon?: import('react').ReactNode }} GooeyNavItem
+ * @param {object} props
+ * @param {GooeyNavItem[]} [props.items]
+ * @param {number} [props.initialActiveIndex]
+ * @param {number} [props.activeIndex]
+ * @param {(index: number) => void} [props.onChange]
+ * @param {'dark' | 'light'} [props.theme]
+ * @param {string} [props.color]
+ * @param {string} [props.activeTextColor]
+ * @param {string[]} [props.colors]
+ * @param {'sm' | 'md' | 'lg'} [props.size]
+ * @param {boolean} [props.frame]
+ * @param {number} [props.animationTime]
+ * @param {number} [props.particleCount]
+ * @param {number} [props.timeVariance]
+ * @param {number} [props.spread]
+ * @param {number} [props.gooeyness]
+ * @param {number} [props.wobble]
+ * @param {boolean} [props.hoverEffect]
+ * @param {string} [props.className]
+ * @param {import('react').CSSProperties} [props.style]
+ */
 const GooeyNav = ({
   items = DEFAULT_ITEMS,
   initialActiveIndex = 0,
@@ -209,7 +232,7 @@ const GooeyNav = ({
   theme = 'dark',
   color,
   activeTextColor,
-  colors = [],
+  colors = /** @type {string[]} */ ([]),
   size = 'md',
   frame = true,
   animationTime = 600,

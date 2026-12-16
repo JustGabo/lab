@@ -1,9 +1,4 @@
-import { Outfit } from "next/font/google";
-
-const sans = Outfit({
-    subsets: ["latin"],
-    weight: ["400", "500", "600"],
-});
+import { outfit } from "@/lib/fonts/outfit";
 
 const columns = [
     {
@@ -22,7 +17,7 @@ const columns = [
 
 export default function TimberlinePage() {
     return (
-        <main className={`${sans.className} relative h-dvh overflow-hidden bg-[#f3f1ec] text-[#1a1a1a]`}>
+        <main className={`${outfit.className} relative h-dvh overflow-hidden bg-[#f3f1ec] text-[#1a1a1a]`}>
             <img
                 src="/timberline/hills.png"
                 alt=""
@@ -70,7 +65,7 @@ export default function TimberlinePage() {
                 ))}
             </section>
             <p
-                className={`${sans.className} pointer-events-none absolute bottom-0 left-0 whitespace-nowrap font-medium leading-none tracking-[-0.055em] text-white`}
+                className={`${outfit.className} pointer-events-none absolute bottom-0 left-0 whitespace-nowrap font-medium leading-none tracking-[-0.055em] text-white`}
                 style={{ fontSize: "23.3vw", transform: "translateY(26%)" }}
             >
                 Timberline

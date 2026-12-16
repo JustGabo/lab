@@ -1,6 +1,14 @@
 "use client";
 
+import type { CSSProperties } from "react";
 import GooeyNav from "@/components/GooeyNav";
+
+const lightFrameStyle = {
+    "--gn-frame": "#ffffff",
+    "--gn-frame-edge": "rgba(17, 17, 17, 0.08)",
+    "--gn-frame-highlight": "rgba(255, 255, 255, 0.9)",
+    "--gn-frame-shadow": "none",
+} as CSSProperties;
 
 const items = [
     { label: "Index", href: "#" },
@@ -19,12 +27,7 @@ export default function GooeyPage() {
                 theme="light"
                 color="#111111"
                 colors={["#2f5bff", "#8aa4ff"]}
-                style={{
-                    "--gn-frame": "#ffffff",
-                    "--gn-frame-edge": "rgba(17, 17, 17, 0.08)",
-                    "--gn-frame-highlight": "rgba(255, 255, 255, 0.9)",
-                    "--gn-frame-shadow": "none",
-                }}
+                style={lightFrameStyle}
                 size="md"
                 frame
                 particleCount={11}

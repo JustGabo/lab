@@ -1,10 +1,5 @@
-import { Outfit } from "next/font/google";
 import Lightfall from "@/components/Lightfall";
-
-const display = Outfit({
-    subsets: ["latin"],
-    weight: "500",
-});
+import { outfit } from "@/lib/fonts/outfit";
 
 const links = ["Terms", "Privacy", "Notes"];
 
@@ -38,7 +33,7 @@ export default function NorthlinePage() {
                 />
             </div>
             <p
-                className={`${display.className} pointer-events-none text-white absolute pr-10 bottom-0 left-1/2 z-0 whitespace-nowrap leading-none tracking-[-0.055em]`}
+                className={`${outfit.className} pointer-events-none text-white absolute pr-10 bottom-0 left-1/2 z-0 whitespace-nowrap leading-none tracking-[-0.055em]`}
                 style={{
                     fontSize: "27vw",
                     transform: "translate(-50%, 22%)",
